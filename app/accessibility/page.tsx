@@ -4,7 +4,7 @@ import LegalPageLayout from "../components/LegalPageLayout";
 export const metadata: Metadata = {
   title: "הצהרת נגישות",
   description:
-    "הצהרת הנגישות של אתר naomg.co.il — התאמות לחוק שוויון זכויות לאנשים עם מוגבלות, ת״י 5568 ו-WCAG AA.",
+    "הצהרת הנגישות של האתרים של NoamG (noamg.co.il ותתי-הדומיינים שלו) — התאמות לחוק שוויון זכויות לאנשים עם מוגבלות, ת״י 5568 ו-WCAG AA.",
   alternates: { canonical: "/accessibility" },
   robots: { index: true, follow: true },
 };
@@ -13,8 +13,8 @@ export default function AccessibilityPage() {
   return (
     <LegalPageLayout
       title="הצהרת נגישות"
-      lastUpdated="06.05.2026"
-      intro="אתר naomg.co.il מופעל על ידי tavniot.com ומספק מידע ושירותים בתחום בניית אתרים ושירותים דיגיטליים לעסקים."
+      lastUpdated="07.10.2026"
+      intro="הצהרה זו חלה על האתרים של NoamG: noamg.co.il ותתי-הדומיינים שלו, לרבות מחשבון המשרד לרואי חשבון &quot;יתרה 0&quot; (yitra0.noamg.co.il). האתרים מופעלים על ידי גמליאל נועם (NoamG) ומספקים מידע ושירותים בתחום אוטומציה, בינה מלאכותית ושירותים דיגיטליים לעסקים."
     >
       <p>
         אנו רואים חשיבות רבה במתן שירות שוויוני, מכבד ונגיש לכלל המשתמשים,
@@ -61,6 +61,11 @@ export default function AccessibilityPage() {
       <p>
         אם נתקלת בקושי בצפייה בסרטון או בכל רכיב אחר באתר, ניתן לפנות אלינו
         ונשמח לספק את המידע בדרך חלופית ונגישה.
+      </p>
+      <p>
+        במחשבון &quot;יתרה 0&quot; משולב יומן לתיאום שיחות של ספק חיצוני
+        (Cal.com), שנגישותו באחריות הספק. מי שמתקשה בשימוש ביומן מוזמן לתאם
+        שיחה בטלפון או בוואטסאפ במספר שמופיע למטה.
       </p>
 
       <h2>פנייה בנושא נגישות</h2>
