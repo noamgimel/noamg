@@ -74,10 +74,10 @@ export default function AccessibilityPage() {
         לשיפור, או צורך בקבלת מידע בפורמט נגיש — נשמח לשמוע ולעזור.
       </p>
       <p>
-        <strong>רכז הנגישות:</strong> נועם גמליאל
+        <strong>רכז הנגישות:</strong> גמליאל נועם
         <br />
         דוא״ל:{" "}
-        <a href="mailto:noam.gamliel@gmail.com">noam.gamliel@gmail.com</a>
+        <a href="mailto:info@noamg.co.il">info@noamg.co.il</a>
         <br />
         טלפון: <a href="tel:+972545363118" dir="ltr">054-5363118</a>
       </p>

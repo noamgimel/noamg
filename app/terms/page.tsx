@@ -130,7 +130,7 @@ export default function TermsPage() {
         <strong>גמליאל נועם (NoamG)</strong>
         <br />
         דוא״ל:{" "}
-        <a href="mailto:noam.gamliel@gmail.com">noam.gamliel@gmail.com</a>
+        <a href="mailto:info@noamg.co.il">info@noamg.co.il</a>
         <br />
         טלפון: <a href="tel:+972545363118" dir="ltr">054-5363118</a>
       </p>

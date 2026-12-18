@@ -63,7 +63,18 @@ export default function Footer() {
           </nav>
 
           <div className="flex flex-col gap-1 text-xs text-cream/65 md:items-end">
-            <div>© {new Date().getFullYear()} נועם גמליאל. כל הזכויות שמורות.</div>
+            <div>© {new Date().getFullYear()} גמליאל נועם (NoamG), עוסק פטור. כל הזכויות שמורות.</div>
+            <div>
+              טלפון:{" "}
+              <a href="tel:+972545363118" dir="ltr" className="hover:text-cream transition-colors">
+                054-5363118
+              </a>
+              {" · "}
+              דוא״ל:{" "}
+              <a href="mailto:info@noamg.co.il" dir="ltr" className="hover:text-cream transition-colors">
+                info@noamg.co.il
+              </a>
+            </div>
           </div>
         </div>
       </div>
