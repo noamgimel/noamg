@@ -63,7 +63,7 @@ export default function Footer() {
           </nav>
 
           <div className="flex flex-col gap-1 text-xs text-cream/65 md:items-end">
-            <div>© {new Date().getFullYear()} גמליאל נועם (NoamG), עוסק פטור. כל הזכויות שמורות.</div>
+            <div>© {new Date().getFullYear()} גמליאל נועם (NoamG). כל הזכויות שמורות.</div>
             <div>
               טלפון:{" "}
               <a href="tel:+972545363118" dir="ltr" className="hover:text-cream transition-colors">
